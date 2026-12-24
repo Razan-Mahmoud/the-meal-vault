@@ -1,7 +1,7 @@
 import Image from "next/image";
 import MainHeader from "./layout-components/main-header";
 
-import bgPic from "@/public/bg3.webp";
+import bgPic from "@/bg3.webp";
 import MainFooter from "./layout-components/main-footer";
 
 export default function RootLayout({
