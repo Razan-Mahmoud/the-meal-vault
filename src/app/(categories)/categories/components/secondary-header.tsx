@@ -18,7 +18,6 @@ export default function SecondaryHeader() {
         alt="rosemary on a table"
         fill
         loading="eager"
-        priority
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className="absolute -z-10 object-cover object-center"
       />
@@ -37,7 +36,6 @@ export default function SecondaryHeader() {
               alt="a maple leaf"
               fill
               loading="eager"
-              priority
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
               className="rounded-lg object-cover"
             />

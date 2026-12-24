@@ -14,7 +14,6 @@ export default function AreasMainPage() {
           src={mapPicture}
           alt="a world map"
           fill
-          priority
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="h-full w-full object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
         />
