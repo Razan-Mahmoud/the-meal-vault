@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import northAmericaMap from "@/public/north-america-vector2.png";
+import northAmericaMap from "@/public/north-america-vector.webp";
 
 export default function NorthAmericaCard() {
   const mapDetails = [
@@ -19,6 +19,9 @@ export default function NorthAmericaCard() {
           src={northAmericaMap}
           alt="North America Map"
           fill
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="-z-10 object-contain"
         />
 

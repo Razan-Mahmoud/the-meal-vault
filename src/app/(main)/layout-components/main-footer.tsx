@@ -1,5 +1,5 @@
 import Image from "next/image";
-import bgMain from "@/public/bg-main.jpg";
+import bgMain from "@/public/bg-main.webp";
 import Link from "next/link";
 import mainLogo from "@/public/leaf-maple-svgrepo-com.svg";
 import { Copyright } from "lucide-react";
@@ -56,6 +56,9 @@ export default function MainFooter() {
         src={bgMain}
         alt="spoons full of spices"
         fill
+        unoptimized
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className="-z-10 rounded-md object-cover object-center"
       />
 
@@ -73,6 +76,8 @@ export default function MainFooter() {
                 src={mainLogo}
                 alt="a maple leaf"
                 fill
+                loading="eager"
+                priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                 className="rounded-lg object-cover"
               />

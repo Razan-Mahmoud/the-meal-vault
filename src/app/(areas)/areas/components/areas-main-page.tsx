@@ -1,5 +1,5 @@
 import Image from "next/image";
-import mapPicture from "@/public/globe.jpg";
+import mapPicture from "@/public/globe.webp";
 import Link from "next/link";
 
 export default function AreasMainPage() {
@@ -13,6 +13,9 @@ export default function AreasMainPage() {
         <Image
           src={mapPicture}
           alt="a world map"
+          fill
+          priority
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="h-full w-full object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
         />
       </Link>

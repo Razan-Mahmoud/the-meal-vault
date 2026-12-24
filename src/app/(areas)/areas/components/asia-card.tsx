@@ -1,4 +1,4 @@
-import asiaMap from "@/public/asia-vector.png";
+import asiaMap from "@/public/asia-vector.webp";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -23,7 +23,15 @@ export default function AsiaCard() {
 
       <div className="relative aspect-square h-full md:h-2/3">
         {/* main map */}
-        <Image src={asiaMap} alt="Asia Map" fill className="-z-10 object-contain object-center" />
+        <Image
+          src={asiaMap}
+          alt="Asia Map"
+          fill
+          className="-z-10 object-contain object-center"
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        />
         {/* countries buttons */}
         <div className="absolute inset-0 z-10 flex h-full flex-wrap items-center justify-center gap-4 md:gap-6">
           {mapDetails.map((country) => {

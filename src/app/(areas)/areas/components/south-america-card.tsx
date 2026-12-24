@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import southAmericaMap from "@/public/south-america-vector.png";
+import southAmericaMap from "@/public/south-america-vector.webp";
 
 export default function SouthAmericaCard() {
   const mapDetails = [
@@ -20,6 +20,9 @@ export default function SouthAmericaCard() {
           src={southAmericaMap}
           alt="South America Map"
           fill
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="-z-10 object-contain"
         />
 

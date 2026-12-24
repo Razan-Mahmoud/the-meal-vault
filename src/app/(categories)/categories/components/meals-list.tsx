@@ -2,7 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import BackButton from "@/app/(main)/layout-components/back-button";
-import backupPhoto from "@/public/pasta-italian.jpg";
+import backupPhoto from "@/public/pasta-italian.webp";
 import { CategoryMeal } from "@/lib/types/categories";
 
 type MealsListPageProps = {
@@ -26,6 +26,8 @@ export default async function MealsListPage({ id, fetcher }: MealsListPageProps)
                 src={meal.strMealThumb ? meal.strMealThumb : backupPhoto}
                 alt={meal.strMeal}
                 fill
+                unoptimized
+                loading="lazy"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover object-center transition-transform duration-350 group-hover:scale-110"
               />

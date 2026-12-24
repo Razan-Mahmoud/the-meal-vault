@@ -1,4 +1,4 @@
-import breakfastPic from "@/public/breakfast.jpg";
+import breakfastPic from "@/public/breakfast.webp";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -29,6 +29,9 @@ export default function BreakfastCategoryCard() {
               src={card.src}
               alt={card.alt}
               fill
+              unoptimized
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
             />
 

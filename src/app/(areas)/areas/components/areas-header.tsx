@@ -1,5 +1,5 @@
 import Image from "next/image";
-import mapPic from "@/public/map-of-the-world.jpg";
+import mapPic from "@/public/map-of-the-world.webp";
 import mainLogo from "@/public/leaf-maple-svgrepo-com.svg";
 import Link from "next/link";
 import { ThemeToggle } from "@/app/(main)/layout-components/theme-toggle-button";
@@ -12,6 +12,9 @@ export default function AreasHeader() {
         src={mapPic}
         alt="world map"
         fill
+        loading="eager"
+        priority
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className="absolute -z-10 object-cover object-center"
       />
 
@@ -28,6 +31,8 @@ export default function AreasHeader() {
               src={mainLogo}
               alt="a maple leaf"
               fill
+              loading="eager"
+              priority
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
               className="rounded-lg object-cover"
             />

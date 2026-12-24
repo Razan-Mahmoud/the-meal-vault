@@ -1,8 +1,8 @@
 import Image from "next/image";
-import miscPic from "@/public/misc.jpg";
-import sidePic from "@/public/french-fries.jpg";
-import starterPic from "@/public/cheese-plate.jpg";
-import pastaPic from "@/public/pasta-italian.jpg";
+import miscPic from "@/public/misc.webp";
+import sidePic from "@/public/french-fries.webp";
+import starterPic from "@/public/cheese-plate.webp";
+import pastaPic from "@/public/pasta-italian.webp";
 import Link from "next/link";
 
 const categoryCards = [
@@ -54,6 +54,9 @@ export default function SideDishCategory() {
               src={card.src}
               alt={card.alt}
               fill
+              unoptimized
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="h-full w-full rounded-md object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
             />
 

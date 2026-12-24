@@ -1,7 +1,7 @@
 import Image from "next/image";
 import MainHeader from "./layout-components/main-header";
 
-import bgPic from "@/public/bg3.jpg";
+import bgPic from "@/public/bg3.webp";
 import MainFooter from "./layout-components/main-footer";
 
 export default function RootLayout({
@@ -18,6 +18,7 @@ export default function RootLayout({
           src={bgPic}
           alt="vegetables and spices"
           fill
+          loading="eager"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="-z-10 rounded-md object-cover"
           priority

@@ -1,9 +1,9 @@
-import beefPic from "@/public/bbq.jpg";
-import chickenPic from "@/public/chicken-fillet.jpg";
-import lambPic from "@/public/lamb-chops.jpg";
-import porkPic from "@/public/pork.jpg";
-import sushiPic from "@/public/sushi.png";
-import goatPic from "@/public/biryani.jpg";
+import beefPic from "@/public/bbq.webp";
+import chickenPic from "@/public/chicken-fillet.webp";
+import lambPic from "@/public/lamb-chops.webp";
+import porkPic from "@/public/pork.webp";
+import sushiPic from "@/public/sushi.webp";
+import goatPic from "@/public/biryani.webp";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -70,6 +70,9 @@ export default function MainDishCategory() {
               src={card.src}
               alt={card.alt}
               fill
+              unoptimized
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="h-full w-full object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
             />
 

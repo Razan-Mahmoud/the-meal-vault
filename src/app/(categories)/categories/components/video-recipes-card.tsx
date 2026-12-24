@@ -1,13 +1,19 @@
 import { Play } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import veganCakePic from "@/public/vegan-cake.webp";
+import beefStiFryPic from "@/public/beef-and-broccoli-stri-fry.webp";
+import gateauPic from "@/public/chocolate-gateau.webp";
+import bahnMiPic from "@/public/vegan-banh-mi.webp";
+import ensiamadaPic from "@/public/ensaimada.webp";
+import cucumberSalad from "@/public/cucumber-and-fennel-salad.webp";
 
 export default function VideoRecipesCard() {
   const videoCardsInfo = [
     {
       title: "Beef and Broccoli Stir-Fry",
       href: "https://www.youtube.com/watch?v=BBABeZjlRM8",
-      src: "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
+      src: beefStiFryPic,
       idMeal: "53366",
       strCategory: "Beef",
     },
@@ -15,28 +21,28 @@ export default function VideoRecipesCard() {
     {
       title: "Chocolate Gateau",
       href: "https://www.youtube.com/watch?v=dsJtgmAhFF4",
-      src: "https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg",
+      src: gateauPic,
       idMeal: "52776",
       strCategory: "Dessert",
     },
     {
       title: "Vegan banh mi",
       href: "https://www.youtube.com/watch?v=i0_C3eRTbgg",
-      src: "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg",
+      src: bahnMiPic,
       idMeal: "53250",
       strCategory: "Vegan",
     },
     {
       title: "Ensaimada",
       href: "https://www.youtube.com/watch?v=_Quo9Tgxih4",
-      src: "https://www.themealdb.com/images/media/meals/1ugsho1763248007.jpg",
+      src: ensiamadaPic,
       idMeal: "53149",
       strCategory: "Dessert",
     },
     {
       title: "Cucumber & fennel salad",
       href: "https://www.youtube.com/watch?v=q37qn81lg5c",
-      src: "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
+      src: cucumberSalad,
       idMeal: "53378",
       strCategory: "Side",
     },
@@ -53,9 +59,12 @@ export default function VideoRecipesCard() {
           className="relative block aspect-video h-2/3 w-full overflow-hidden rounded-lg"
         >
           <Image
-            src="https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg"
+            src={veganCakePic}
             alt="Vegan Chocolate Cake"
             fill
+            unoptimized
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="rounded-md object-cover object-center transition-transform duration-500 ease-in-out hover:scale-110"
           />
 
@@ -89,6 +98,7 @@ export default function VideoRecipesCard() {
                   src={card.src}
                   alt={card.title}
                   fill
+                  unoptimized
                   className="rounded-md object-cover object-center transition-transform duration-500 ease-in-out hover:scale-110"
                 />
 

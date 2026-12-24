@@ -5,7 +5,7 @@ import MealDirections from "./meal-directions";
 import MealVideo from "./meal-video";
 import BackButton from "@/app/(main)/layout-components/back-button";
 import { MealDetails } from "@/lib/types/meal-details";
-import alternatePic from "@/public/pasta-italian.jpg";
+import alternatePic from "@/public/pasta-italian.webp";
 
 function getIngredients(meal: MealDetails) {
   return Array.from({ length: 20 }, (_, i) => i + 1)
@@ -48,6 +48,8 @@ export default function MealDetailsPage({ meal }: MealDetailsPageProps) {
           src={meal.strMealThumb ? meal.strMealThumb : alternatePic}
           alt={meal.strMeal}
           fill
+          unoptimized
+          loading="lazy"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="rounded-md object-cover object-center"
         />

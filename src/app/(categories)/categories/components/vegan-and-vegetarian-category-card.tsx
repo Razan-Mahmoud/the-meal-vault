@@ -1,5 +1,5 @@
-import veganPic from "@/public/vegan.jpg";
-import vegetarianPic from "@/public/vegetarian.jpg";
+import veganPic from "@/public/vegan.webp";
+import vegetarianPic from "@/public/vegetarian.webp";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -41,6 +41,9 @@ export default function VeganAndVegetarianCategoryCard() {
               src={card.src}
               alt={card.alt}
               fill
+              unoptimized
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover object-center transition-transform duration-300 ease-in-out hover:scale-110"
             />
             {/* text and overlaying  layer */}

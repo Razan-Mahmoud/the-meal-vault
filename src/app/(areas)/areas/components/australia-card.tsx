@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import australiaMap from "@/public/australia-vector.png";
+import australiaMap from "@/public/australia-vector.webp";
 
 export default function AustraliaCard() {
   const mapDetails = [{ id: "Australian", label: "Australian" }];
@@ -14,6 +14,9 @@ export default function AustraliaCard() {
           src={australiaMap}
           alt="Australia Map"
           fill
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="-z-10 object-contain object-center"
         />
         <div className="z-10 flex h-full items-center justify-center">

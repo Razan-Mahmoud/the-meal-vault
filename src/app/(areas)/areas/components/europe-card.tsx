@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import europeMap from "@/public/europe-vector.png";
+import europeMap from "@/public/europe-vector.webp";
 
 export default function EuropeCard() {
   const mapDetails = [
@@ -24,7 +24,15 @@ export default function EuropeCard() {
       {/* title */}
       <p className="text-center text-3xl font-medium dark:text-neutral-300">Europe</p>
       <div className="relative aspect-square size-full md:h-2/3">
-        <Image src={europeMap} alt="Europe Map" fill className="-z-10 object-contain" />
+        <Image
+          src={europeMap}
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          alt="Europe Map"
+          fill
+          className="-z-10 object-contain"
+        />
 
         {/* countries buttons */}
         <div className="z-10 flex h-full flex-wrap items-center justify-center gap-3 md:gap-6">

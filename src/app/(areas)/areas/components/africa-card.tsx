@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import africaMap from "@/public/africa-vectors.png";
+import africaMap from "@/public/africa-vectors.webp";
 
 export default function AfricaCard() {
   const mapDetails = [
@@ -19,6 +19,9 @@ export default function AfricaCard() {
           src={africaMap}
           alt="Africa Map"
           fill
+          unoptimized
+          loading="lazy"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="-z-10 h-full w-full object-contain object-center"
         />
         {/* countries buttons */}
